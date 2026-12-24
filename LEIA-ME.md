@@ -4,9 +4,19 @@ Transforme fotos em impressões com paleta limitada. O Retícula reúne um filtr
 
 **Requer Hórus Design build 200 ou posterior.** [Baixar o addon](https://github.com/LuanCF4/Horus-Reticula/releases/download/v1.1/Reticula.horusaddon) · [Comparar os 16 presets](https://github.com/LuanCF4/Horus-Reticula/releases/download/v1.1/Reticula-Preview.html) · [English](README.md)
 
+## Os mesmos ajustes em um cartaz
+
+| [![Retícula · Original · cartaz](images/examples/poster-00.png)](images/examples/poster-00.png) | [![Retícula · Amora · cartaz](images/examples/poster-06.png)](images/examples/poster-06.png) | [![Retícula · Jornal · cartaz](images/examples/poster-07.png)](images/examples/poster-07.png) | [![Retícula · Cartaz · cartaz](images/examples/poster-14.png)](images/examples/poster-14.png) |
+| :---: | :---: | :---: | :---: |
+| **Original** | **Amora** | **Jornal** | **Cartaz** |
+
+Amplie o céu para comparar os pontos diagonais, a trama de jornal e as grandes áreas de tinta. Depois de escolher o padrão, ajuste as cores da tinta e do papel.
+
+**[Comparar os 32 resultados lado a lado](GALERIA.md)** · [Baixar a prévia interativa](https://github.com/LuanCF4/Horus-Reticula/releases/download/v1.1/Reticula-Preview.html)
+
 ## Instalação
 
-1. [Atualize o Hórus Design](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.201) no Android 10 ou posterior.
+1. [Atualize o Hórus Design](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.202) no Android 10 ou posterior.
 2. Baixe [Reticula.horusaddon](https://github.com/LuanCF4/Horus-Reticula/releases/download/v1.1/Reticula.horusaddon).
 3. Em **Configurações → Addons → Instalar addon**, escolha o arquivo e revise os acessos.
 4. Abra uma imagem e vá em **Filtros → Artísticos → Retícula**.
