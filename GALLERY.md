@@ -1,8 +1,8 @@
 <a id="top"></a>
 
-# Retícula · Gallery
+# Dot Crush · Gallery
 
-[Overview](README.md) · [Português](GALERIA.md) · [Download addon](https://github.com/LuanCF4/Horus-Reticula/releases/download/v1.1/Reticula.horusaddon)
+[Overview](README.md) · [Português](GALERIA.md) · [Download addon](https://github.com/LuanCF4/Horus-Reticula/releases/download/v1.1.1/Dot-Crush.horusaddon)
 
 Hórus rendered every example below. Open any image at full size to check highlights and fine edges. The first row shows the input.
 

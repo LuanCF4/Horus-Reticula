@@ -1,14 +1,14 @@
 <a id="top"></a>
 
-# Retícula · Galeria
+# Dot Crush · Galeria
 
-[Apresentação](LEIA-ME.md) · [English](GALLERY.md) · [Baixar addon](https://github.com/LuanCF4/Horus-Reticula/releases/download/v1.1/Reticula.horusaddon)
+[Apresentação](LEIA-ME.md) · [English](GALLERY.md) · [Baixar addon](https://github.com/LuanCF4/Horus-Reticula/releases/download/v1.1.1/Dot-Crush.horusaddon)
 
 O Hórus renderizou cada exemplo abaixo. Abra as imagens em tamanho real para conferir os reflexos e as bordas. A primeira linha mostra os originais.
 
 <a id="set0"></a>
 
-## Retícula
+## Dot Crush
 
 | Predefinição | Fotografia | Cartaz SOL |
 | :--- | :---: | :---: |

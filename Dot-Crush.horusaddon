@@ -1,8 +1,8 @@
 {
   "format": 7,
   "id": "studio.horus.reticula",
-  "name": "Retícula",
-  "version": "1.1",
+  "name": "Dot Crush",
+  "version": "1.1.1",
   "author": "Hórus Design",
   "description": "16 cores, paleta por imagem e difusão na camada inteira. Requer suporte à etapa DITHER.",
   "contributions": [
@@ -955,7 +955,7 @@
           "Paleta": "Palette",
           "Pontos": "Dots",
           "Prata": "Silver",
-          "Retícula": "Dither Screen",
+          "Retícula": "Dot Crush",
           "Saturação": "Saturation",
           "Tamanho do pixel": "Pixel size",
           "Tela analógica": "Analog screen",
@@ -1003,7 +1003,7 @@
           "Paleta": "Paleta",
           "Pontos": "Puntos",
           "Prata": "Plata",
-          "Retícula": "Retícula",
+          "Retícula": "Dot Crush",
           "Saturação": "Saturación",
           "Tamanho do pixel": "Tamaño del píxel",
           "Tela analógica": "Pantalla analógica",
@@ -1051,7 +1051,7 @@
           "Paleta": "Palette",
           "Pontos": "Points",
           "Prata": "Argent",
-          "Retícula": "Trame",
+          "Retícula": "Dot Crush",
           "Saturação": "Saturation",
           "Tamanho do pixel": "Taille des pixels",
           "Tela analógica": "Écran analogique",
@@ -1099,7 +1099,7 @@
           "Paleta": "Palette",
           "Pontos": "Punkte",
           "Prata": "Silber",
-          "Retícula": "Raster",
+          "Retícula": "Dot Crush",
           "Saturação": "Sättigung",
           "Tamanho do pixel": "Pixelgröße",
           "Tela analógica": "Analoganzeige",
@@ -1147,7 +1147,7 @@
           "Paleta": "パレット",
           "Pontos": "ドット",
           "Prata": "銀",
-          "Retícula": "ディザ",
+          "Retícula": "Dot Crush",
           "Saturação": "彩度",
           "Tamanho do pixel": "ピクセルサイズ",
           "Tela analógica": "アナログ画面",
@@ -1195,7 +1195,7 @@
           "Paleta": "调色板",
           "Pontos": "圆点",
           "Prata": "银色",
-          "Retícula": "网屏",
+          "Retícula": "Dot Crush",
           "Saturação": "饱和度",
           "Tamanho do pixel": "像素尺寸",
           "Tela analógica": "模拟屏幕",
@@ -1203,6 +1203,9 @@
           "Tinta escura": "暗色",
           "Tintas": "油墨",
           "Trama": "编织"
+        },
+        "pt": {
+          "Retícula": "Dot Crush"
         }
       }
     },
